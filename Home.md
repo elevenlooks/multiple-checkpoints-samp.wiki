@@ -1,1 +1,1 @@
-multiple-checkpoints-samp wiki.
+.
