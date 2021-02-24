@@ -7,7 +7,7 @@
 * [IsValidPlayerCP](Functions#isvalidplayercp)
 * [DestroyAllCPs](Functions#destroyallcps)
 * [IsPlayerInCP](Functions#isplayerincp)
-* [HaveAnyCP](Functions#haveanycp)
+* [DoesHaveAnyCP](Functions#doeshaveanycp)
 * [CountPlayerCPs](Functions#countplayercps)
 
 ## [Callbacks](Callbacks)
