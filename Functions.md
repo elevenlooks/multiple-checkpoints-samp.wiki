@@ -80,3 +80,16 @@
 >	* It will print an error message if playerid is not connected
  
 ***
+
+#### GetCPPosition
+>* **Parameters:**
+>	* `playerid`: The id of the player who has the CP
+>	* `cpid`: The id of the checkpoint(Returned by ShowCP)
+>	* `&Float:x, &Float:y, &Float:z`: the variables to save the position in to
+>* **Returns:**
+>	* 0 if player is not connected or player doesn't have any checkpoint
+>	* 1 if successful
+>* **Remarks:**
+>	* It will print an error message if playerid is not connected or cpid is invalid
+ 
+***
